@@ -36,12 +36,12 @@ public class BSTsuccessor {
 
         // Go to left subtree
         if (data < root.data) {
-            root.left = create(root.left, data);
+            create(root.left, data);
         }
 
         // Go to right subtree
         else if (data > root.data) {
-            root.right = create(root.right, data);
+            create(root.right, data);
         }
 
         // Return the current root
